@@ -1,0 +1,53 @@
+{
+    "cafe":[
+        {
+            "id": 1,
+            "drink": "Ice latte",
+            "size": ["s","M","L"],
+            "price": 1.5,
+            "description": "Made Cambodia",
+            "image": "https://www.livveganstrong.com/wp-content/uploads/2024/08/blueberry-iced-latte.jpg"
+        },
+        {
+            "id": 2,
+            "drink": "Matcha latte",
+            "size": ["s","M","L"],
+            "price": 1.5,
+            "description": "Made Cambodia",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZtWXO4dq5pQmhUUNKv7f5W-ApXc__OVGC4w&s"
+        },
+        {
+            "id": 3,
+            "drink": "Americano latte",
+            "size": ["s","M","L"],
+            "price": 1.5,
+            "description": "Made Cambodia",
+            "image": "https://i0.wp.com/www.yesmooretea.com/wp-content/uploads/2021/11/Iced-Americano-7.jpg?resize=1100%2C1650&ssl=1"
+        },
+        {
+            "id": 4,
+            "drink": "Milk Tea",
+            "size": ["s","M","L"],
+            "price": 1.5,
+            "description": "Made Cambodia",
+            "image": "https://worldlytreat.com/wp-content/uploads/2024/04/Tiger-milk-tea-3.jpg"
+        },
+        {
+            "id": 5,
+            "drink": "Green Tea",
+            "size": ["s","M","L"],
+            "price": 1.5,
+            "description": "Made Cambodia",
+            "image": "https://gimmedelicious.com/wp-content/uploads/2018/03/Iced-Matcha-Latte2.jpg"
+        },
+        {
+            "id": 6,
+            "drink": "Lemon Tea",
+            "size": ["s","M","L"],
+            "price": 1.5,
+            "description": "Made Cambodia",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDWxAddU5dyEGnk5KQx8u85aC8uLRHHjrSZw&s"
+        }
+        
+    ]
+}
