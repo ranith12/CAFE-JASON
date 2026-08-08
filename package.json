@@ -3,12 +3,14 @@
   "version": "1.0.0",
   "main": "app.js",
   "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": ["cafe", "json-server", "api"],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "A JSON Server API for cafe menu items",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^17.2.2",
